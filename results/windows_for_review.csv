@@ -1,0 +1,1732 @@
+﻿Account_Domain,Account_Name,ComputerName,Creator_Process_ID,EventCode,EventType,Keywords,LogName,Logon_ID,Message,New_Process_ID,New_Process_Name,OpCode,Process_Command_Line,RecordNumber,Security_ID,SourceName,TaskCategory,Token_Elevation_Type,Token_Elevation_Type_id,Type,action,app,body,date_hour,date_mday,date_minute,date_month,date_second,date_wday,date_year,date_zone,dest,dest_nt_domain,dest_nt_host,dvc,dvc_nt_host,event_id,eventtype,host,id,index,linecount,member_dn,member_id,member_nt_domain,name,object,product,punct,session_id,severity,severity_id,signature,signature_id,source,sourcetype,splunk_server,src,src_nt_domain,status,subject,tag,tag::eventtype,timeendpos,timestartpos,user,vendor,_bkt,_cd,_eventtype_color,_indextime,_pre_msg,_raw,_serial,_si,_sourcetype,_time,Exit_Status,Process_ID,Process_Name,Authentication_Package,Impersonation_Level,Key_Length,Logon_GUID,Logon_Process,Logon_Type,Package_Name__NTLM_only_,Source_Network_Address,Source_Port,Transited_Services,src_ip,src_port,tag::app,src_user,Creator_Process_Name,Mandatory_Label,Access_Mask,Access_Reasons,Accesses,Handle_ID,Object_Name,Object_Server,Object_Type,Privileges_Used_for_Access_Check,ReadData__or_ListDirectory_,Resource_Attributes,Restricted_SID_Count,Transaction_ID,privilege_id,vendor_privilege,source_row,EventID,description,review_reason
+"[""-"", ""WAYNECORPINC""]","[""-"", ""we9028srv$""]",we9028srv.waynecorpinc.local,,4624,0,Audit Success,Security,"[""0x0"", ""0x15D68DA""]","An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Delegation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9028srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x15D68DA
+	Logon GUID:		{CCFDB956-5500-C439-66AC-A2657C632FF9}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		64654
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",,,Info,,34633,"[""NULL SID"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Logon,,,Information,success,win:remote,"An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Delegation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9028srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x15D68DA
+	Logon GUID:		{CCFDB956-5500-C439-66AC-A2657C632FF9}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		64654
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",22,28,2,august,20,sunday,2016,local,we9028srv.waynecorpinc.local,WAYNECORPINC,we9028srv.waynecorpinc.local,we9028srv,we9028srv,34633,"[""windows_logon_success"", ""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we9028srv,34633,botsv1,64,"-
+we9028srv$","NULL SID
+NT AUTHORITY\SYSTEM","NULL SID
+NT AUTHORITY\",An account was successfully logged on,WinEventLog:Security,Windows,//_::_==___.====..====_=_____.:t_:tt_t_:tt-t_:tt-t,0x15D68DA,Information,0,An account was successfully logged on,4624,WinEventLog:Security,WinEventLog:Security,kraken.local,fe80::a971:d247:426d:612c,"NULL SID
+NT AUTHORITY",success,An account was successfully logged on,"[""authentication"", ""os"", ""remote"", ""security"", ""windows""]","[""authentication"", ""os"", ""security"", ""windows""]",23,0,we9028srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:816725536,none,1473364282,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we9028srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=34633
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we9028srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=34633
+Keywords=Audit Success
+Message=An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Delegation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9028srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x15D68DA
+	Logon GUID:		{CCFDB956-5500-C439-66AC-A2657C632FF9}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		64654
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+",41162,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:20.000 MDT,,0x0,-,Kerberos,Delegation,0,{CCFDB956-5500-C439-66AC-A2657C632FF9},Kerberos,3,-,fe80::a971:d247:426d:612c,64654,-,fe80::a971:d247:426d:612c,64654,remote,,,,,,,,,,,,,,,,,,3,4624,Успешный вход,Контроль по EventID: Успешный вход
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we5878srv$"", ""we5878srv$""]",we5878srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",,,Info,,544375,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,20,sunday,2016,local,we5878srv.waynecorpinc.local,WAYNECORPINC,we5878srv.waynecorpinc.local,we5878srv,we5878srv,544375,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we5878srv,544375,botsv1,46,"we5878srv$
+we5878srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we5878srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we5878srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:769733910,none,1473363519,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we5878srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=544375
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we5878srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=544375
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5878srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-
+",41163,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:20.000 MDT,,0x3b8,C:\Windows\System32\svchost.exe,,,,,,,,,,,,,,we5878srv$,,,,,,,,,,,,,,,,,4,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we3997srv$"", ""we3997srv$""]",we3997srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,529077,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,20,sunday,2016,local,we3997srv.waynecorpinc.local,WAYNECORPINC,we3997srv.waynecorpinc.local,we3997srv,we3997srv,529077,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we3997srv,529077,botsv1,35,"we3997srv$
+we3997srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we3997srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we3997srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:534405658,none,1473359848,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we3997srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529077
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we3997srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529077
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3997srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41164,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:20.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we3997srv$,,,,,,,,,,,,,,,,,5,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we9269srv$"", ""we9269srv$""]",we9269srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,527744,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,20,sunday,2016,local,we9269srv.waynecorpinc.local,WAYNECORPINC,we9269srv.waynecorpinc.local,we9269srv,we9269srv,527744,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we9269srv,527744,botsv1,35,"we9269srv$
+we9269srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we9269srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we9269srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:446591536,none,1473358469,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9269srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=527744
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9269srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=527744
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9269srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41165,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:20.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we9269srv$,,,,,,,,,,,,,,,,,6,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we1662srv$"", ""we1662srv$""]",we1662srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,530569,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,20,sunday,2016,local,we1662srv.waynecorpinc.local,WAYNECORPINC,we1662srv.waynecorpinc.local,we1662srv,we1662srv,530569,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we1662srv,530569,botsv1,35,"we1662srv$
+we1662srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we1662srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we1662srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:368022311,none,1473357239,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we1662srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=530569
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we1662srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=530569
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1662srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41168,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:20.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we1662srv$,,,,,,,,,,,,,,,,,9,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we9390srv$"", ""we9390srv$""]",we9390srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,529078,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,19,sunday,2016,local,we9390srv.waynecorpinc.local,WAYNECORPINC,we9390srv.waynecorpinc.local,we9390srv,we9390srv,529078,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we9390srv,529078,botsv1,35,"we9390srv$
+we9390srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we9390srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we9390srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:427871151,none,1473358184,"08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9390srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529078
+Keywords=Audit Success","08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9390srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529078
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41175,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:19.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we9390srv$,,,,,,,,,,,,,,,,,16,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we9390srv$"", ""we9390srv$""]",we9390srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,533823,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,18,sunday,2016,local,we9390srv.waynecorpinc.local,WAYNECORPINC,we9390srv.waynecorpinc.local,we9390srv,we9390srv,533823,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we9390srv,533823,botsv1,35,"we9390srv$
+we9390srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we9390srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we9390srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:646244435,none,1473361592,"08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9390srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=533823
+Keywords=Audit Success","08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we9390srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=533823
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9390srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41177,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:18.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we9390srv$,,,,,,,,,,,,,,,,,18,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""-"", ""WAYNECORPINC""]","[""-"", ""we4664srv$""]",we4664srv.waynecorpinc.local,,4624,0,Audit Success,Security,"[""0x0"", ""0x1966685""]","An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4664srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1966685
+	Logon GUID:		{E070CA61-40F8-8FD4-3235-15A94E6DF787}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		49852
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",,,Info,,40999,"[""NULL SID"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Logon,,,Information,success,win:remote,"An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4664srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1966685
+	Logon GUID:		{E070CA61-40F8-8FD4-3235-15A94E6DF787}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		49852
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",22,28,2,august,18,sunday,2016,local,we4664srv.waynecorpinc.local,WAYNECORPINC,we4664srv.waynecorpinc.local,we4664srv,we4664srv,40999,"[""windows_logon_success"", ""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we4664srv,40999,botsv1,64,"-
+we4664srv$","NULL SID
+NT AUTHORITY\SYSTEM","NULL SID
+NT AUTHORITY\",An account was successfully logged on,WinEventLog:Security,Windows,//_::_==___.====..====_=_____.:t_:tt_t_:tt-t_:tt-t,0x1966685,Information,0,An account was successfully logged on,4624,WinEventLog:Security,WinEventLog:Security,kraken.local,fe80::a971:d247:426d:612c,"NULL SID
+NT AUTHORITY",success,An account was successfully logged on,"[""authentication"", ""os"", ""remote"", ""security"", ""windows""]","[""authentication"", ""os"", ""security"", ""windows""]",23,0,we4664srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:278223631,none,1473355845,"08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we4664srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=40999
+Keywords=Audit Success","08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we4664srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=40999
+Keywords=Audit Success
+Message=An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4664srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1966685
+	Logon GUID:		{E070CA61-40F8-8FD4-3235-15A94E6DF787}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		49852
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+",41178,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:18.000 MDT,,0x0,-,Kerberos,Impersonation,0,{E070CA61-40F8-8FD4-3235-15A94E6DF787},Kerberos,3,-,fe80::a971:d247:426d:612c,49852,-,fe80::a971:d247:426d:612c,49852,remote,,,,,,,,,,,,,,,,,,19,4624,Успешный вход,Контроль по EventID: Успешный вход
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we8018srv$"", ""we8018srv$""]",we8018srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",,,Info,,544952,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we8018srv.waynecorpinc.local,WAYNECORPINC,we8018srv.waynecorpinc.local,we8018srv,we8018srv,544952,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we8018srv,544952,botsv1,46,"we8018srv$
+we8018srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we8018srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we8018srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:845725607,none,1473364734,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we8018srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=544952
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we8018srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=544952
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8018srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-
+",41182,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x3b8,C:\Windows\System32\svchost.exe,,,,,,,,,,,,,,we8018srv$,,,,,,,,,,,,,,,,,23,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we7075srv$"", ""we7075srv$""]",we7075srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,529551,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we7075srv.waynecorpinc.local,WAYNECORPINC,we7075srv.waynecorpinc.local,we7075srv,we7075srv,529551,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we7075srv,529551,botsv1,35,"we7075srv$
+we7075srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we7075srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we7075srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:760374830,none,1473363377,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we7075srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529551
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we7075srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=529551
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7075srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41183,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we7075srv$,,,,,,,,,,,,,,,,,24,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we4837srv$"", ""we4837srv$""]",we4837srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",,,Info,,543971,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we4837srv.waynecorpinc.local,WAYNECORPINC,we4837srv.waynecorpinc.local,we4837srv,we4837srv,543971,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we4837srv,543971,botsv1,46,"we4837srv$
+we4837srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we4837srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we4837srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:669618916,none,1473361954,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we4837srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=543971
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we4837srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=543971
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we4837srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x3b8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeAssignPrimaryTokenPrivilege
+			SeIncreaseQuotaPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeSystemtimePrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeShutdownPrivilege
+			SeSystemEnvironmentPrivilege
+			SeUndockPrivilege
+			SeManageVolumePrivilege
+
+Disabled Privileges:
+			-
+",41185,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x3b8,C:\Windows\System32\svchost.exe,,,,,,,,,,,,,,we4837srv$,,,,,,,,,,,,,,,,,26,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we1159srv$"", ""we1159srv$""]",we1159srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,531483,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we1159srv.waynecorpinc.local,WAYNECORPINC,we1159srv.waynecorpinc.local,we1159srv,we1159srv,531483,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we1159srv,531483,botsv1,35,"we1159srv$
+we1159srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we1159srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we1159srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:270066747,none,1473355710,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we1159srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=531483
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we1159srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=531483
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we1159srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41190,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we1159srv$,,,,,,,,,,,,,,,,,31,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we8670srv$"", ""we8670srv$""]",we8670srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,530488,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we8670srv.waynecorpinc.local,WAYNECORPINC,we8670srv.waynecorpinc.local,we8670srv,we8670srv,530488,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we8670srv,530488,botsv1,35,"we8670srv$
+we8670srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we8670srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we8670srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:182946019,none,1473354340,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we8670srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=530488
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we8670srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=530488
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8670srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41192,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we8670srv$,,,,,,,,,,,,,,,,,33,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""WAYNECORPINC"", ""WAYNECORPINC""]","[""we7887srv$"", ""we7887srv$""]",we7887srv.waynecorpinc.local,,4703,0,Audit Success,Security,"[""0x3E7"", ""0x3E7""]","A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",,,Info,,542497,"[""NT AUTHORITY\\SYSTEM"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Authorization Policy Change,,,Information,success,win:unknown,"A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-",22,28,2,august,17,sunday,2016,local,we7887srv.waynecorpinc.local,WAYNECORPINC,we7887srv.waynecorpinc.local,we7887srv,we7887srv,542497,"[""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we7887srv,542497,botsv1,35,"we7887srv$
+we7887srv$","NT AUTHORITY\SYSTEM
+NT AUTHORITY\SYSTEM",NT AUTHORITY\,,WinEventLog:Security,Windows,//_::_==___.====..=__===_=____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,,4703,WinEventLog:Security,WinEventLog:Security,kraken.local,we7887srv.waynecorpinc.local,WAYNECORPINC,success,,"[""os"", ""security"", ""windows""]","[""os"", ""security"", ""windows""]",23,0,we7887srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:181182119,none,1473354317,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we7887srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=542497
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4703
+EventType=0
+Type=Information
+ComputerName=we7887srv.waynecorpinc.local
+TaskCategory=Authorization Policy Change
+OpCode=Info
+RecordNumber=542497
+Keywords=Audit Success
+Message=A user right was adjusted.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7887srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x15c4
+	Process Name:		C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+
+Enabled Privileges:
+			SeSecurityPrivilege
+
+Disabled Privileges:
+			-
+",41193,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x15c4,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,,,,,,,,,,we7887srv$,,,,,,,,,,,,,,,,,34,4703,Изменение привилегий токена,Контроль по EventID: Изменение привилегий токена
+"[""-"", ""WAYNECORPINC""]","[""-"", ""we8382srv$""]",we8382srv.waynecorpinc.local,,4624,0,Audit Success,Security,"[""0x0"", ""0x1E42C53""]","An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8382srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1E42C53
+	Logon GUID:		{07CD1F19-BEA5-63D0-FEC5-962937A38031}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		51956
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",,,Info,,49145,"[""NULL SID"", ""NT AUTHORITY\\SYSTEM""]",Microsoft Windows security auditing.,Logon,,,Information,success,win:remote,"An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8382srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1E42C53
+	Logon GUID:		{07CD1F19-BEA5-63D0-FEC5-962937A38031}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		51956
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.",22,28,2,august,17,sunday,2016,local,we8382srv.waynecorpinc.local,WAYNECORPINC,we8382srv.waynecorpinc.local,we8382srv,we8382srv,49145,"[""windows_logon_success"", ""wineventlog_security"", ""wineventlog_windows"", ""winsec""]",we8382srv,49145,botsv1,64,"-
+we8382srv$","NULL SID
+NT AUTHORITY\SYSTEM","NULL SID
+NT AUTHORITY\",An account was successfully logged on,WinEventLog:Security,Windows,//_::_==___.====..====_=_____.:t_:tt_t_:tt-t_:tt-t,0x1E42C53,Information,0,An account was successfully logged on,4624,WinEventLog:Security,WinEventLog:Security,kraken.local,fe80::a971:d247:426d:612c,"NULL SID
+NT AUTHORITY",success,An account was successfully logged on,"[""authentication"", ""os"", ""remote"", ""security"", ""windows""]","[""authentication"", ""os"", ""security"", ""windows""]",23,0,we8382srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:53258006,none,1473352316,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we8382srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=49145
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4624
+EventType=0
+Type=Information
+ComputerName=we8382srv.waynecorpinc.local
+TaskCategory=Logon
+OpCode=Info
+RecordNumber=49145
+Keywords=Audit Success
+Message=An account was successfully logged on.
+
+Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8382srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x1E42C53
+	Logon GUID:		{07CD1F19-BEA5-63D0-FEC5-962937A38031}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	
+	Source Network Address:	fe80::a971:d247:426d:612c
+	Source Port:		51956
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+",41194,"[""kraken.local"", ""botsv1""]",WinEventLog:Security,2016-08-28 16:02:17.000 MDT,,0x0,-,Kerberos,Impersonation,0,{07CD1F19-BEA5-63D0-FEC5-962937A38031},Kerberos,3,-,fe80::a971:d247:426d:612c,51956,-,fe80::a971:d247:426d:612c,51956,remote,,,,,,,,,,,,,,,,,,35,4624,Успешный вход,Контроль по EventID: Успешный вход
